@@ -1,0 +1,10 @@
+# Docker / volumes
+data/
+*.tar
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

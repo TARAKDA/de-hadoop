@@ -1,0 +1,18 @@
+services:
+  hadoop:
+    build: ./hadoop
+    container_name: hadoop
+    hostname: hadoop
+    ports:
+      - "9870:9870"
+      - "8088:8088"
+      - "9864:9864"
+    volumes:
+      - hadoop_namenode:/hadoopdata/dfs/name
+      - hadoop_datanode:/hadoopdata/dfs/data
+      - ./data:/data
+    command: ["/usr/local/bin/start-hadoop.sh"]
+
+volumes:
+  hadoop_namenode:
+  hadoop_datanode:
